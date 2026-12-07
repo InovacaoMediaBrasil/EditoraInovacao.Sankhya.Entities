@@ -37,14 +37,14 @@
       },
       "xunit.runner.visualstudio": {
         "type": "Direct",
-        "requested": "[4.0.1, )",
-        "resolved": "4.0.1",
-        "contentHash": "8CoAaZkniVekR1ycJyxn+hOz+6ZQCDPcoIsIs6ujd4WyFcBMlxGNU15Qb8Uxd4iO4UmOuETb0M6vzBbwX/mfLA=="
+        "requested": "[4.0.2, )",
+        "resolved": "4.0.2",
+        "contentHash": "zRaPcOvd5MTEJlYqRVf4J3zgr2yNL/QDUV13hNJAumjHOwEXvAnSBqSoWTkILdFXbWyQ+VJki7eTWoLJwv5AhQ=="
       },
       "CrispyWaffle": {
         "type": "Transitive",
-        "resolved": "10.4.17",
-        "contentHash": "lncsVuqF7yB4OCjViwZVXIGmHhSQ1JxoXDzeDu2QH+C0dZzmPGfNBGoDtbGJkbSkws6XrpVgTHQGyCs/YyPlfw==",
+        "resolved": "10.5.18",
+        "contentHash": "NezKtJ21u9M9o+2lEpqWVyXQfKyoO6pTfpQ2fTWPkd9Lo6zUUlDgNNVAgjTbb9W05pdTv8+r9RNQVKp7bDerhA==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.4",
           "System.Security.Permissions": "10.0.12",
@@ -244,7 +244,7 @@
       "editorainovacao.sankhya.entities": {
         "type": "Project",
         "dependencies": {
-          "CrispyWaffle": "[10.4.17, )",
+          "CrispyWaffle": "[10.5.18, )",
           "Sankhya": "[5.1.99, )"
         }
       }
