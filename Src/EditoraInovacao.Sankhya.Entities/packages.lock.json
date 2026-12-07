@@ -4,9 +4,9 @@
     ".NETStandard,Version=v2.0": {
       "CrispyWaffle": {
         "type": "Direct",
-        "requested": "[10.5.18, )",
-        "resolved": "10.5.18",
-        "contentHash": "NezKtJ21u9M9o+2lEpqWVyXQfKyoO6pTfpQ2fTWPkd9Lo6zUUlDgNNVAgjTbb9W05pdTv8+r9RNQVKp7bDerhA==",
+        "requested": "[10.5.19, )",
+        "resolved": "10.5.19",
+        "contentHash": "wV0X6Gkkf94C0xXhbGzLDLNa6bDgaLOtx1XPagy6WUS/u71F5he0A0OEe1dV0QG0FQVhP03gdaNOh5QFppdDLA==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.4",
           "System.Security.Permissions": "10.0.12",
@@ -337,9 +337,9 @@
     ".NETStandard,Version=v2.1": {
       "CrispyWaffle": {
         "type": "Direct",
-        "requested": "[10.5.18, )",
-        "resolved": "10.5.18",
-        "contentHash": "NezKtJ21u9M9o+2lEpqWVyXQfKyoO6pTfpQ2fTWPkd9Lo6zUUlDgNNVAgjTbb9W05pdTv8+r9RNQVKp7bDerhA==",
+        "requested": "[10.5.19, )",
+        "resolved": "10.5.19",
+        "contentHash": "wV0X6Gkkf94C0xXhbGzLDLNa6bDgaLOtx1XPagy6WUS/u71F5he0A0OEe1dV0QG0FQVhP03gdaNOh5QFppdDLA==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.4",
           "System.Security.Permissions": "10.0.12",
@@ -645,9 +645,9 @@
     "net8.0": {
       "CrispyWaffle": {
         "type": "Direct",
-        "requested": "[10.5.18, )",
-        "resolved": "10.5.18",
-        "contentHash": "NezKtJ21u9M9o+2lEpqWVyXQfKyoO6pTfpQ2fTWPkd9Lo6zUUlDgNNVAgjTbb9W05pdTv8+r9RNQVKp7bDerhA==",
+        "requested": "[10.5.19, )",
+        "resolved": "10.5.19",
+        "contentHash": "wV0X6Gkkf94C0xXhbGzLDLNa6bDgaLOtx1XPagy6WUS/u71F5he0A0OEe1dV0QG0FQVhP03gdaNOh5QFppdDLA==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.4",
           "System.Security.Permissions": "10.0.12",
